@@ -1,2 +1,7 @@
 - [[Home]]
+- [[Project]]
+- [[Photo & Video]]
 - [[Object Recognition]]
+- [[Brief Code Introduction]]
+- [[commit]]
+- [[Fork Project]]
