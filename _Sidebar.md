@@ -2,7 +2,7 @@
 - [[Project]]
 - [[Photo & Video]]
 - [[Object Recognition]]
-- [[Brief Code Introduction]]
 - [[YOLO]]
+- [[Brief Code Introduction]]
 - [[commit]]
 - [[Fork Project]]
