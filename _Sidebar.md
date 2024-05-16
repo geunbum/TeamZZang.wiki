@@ -3,5 +3,6 @@
 - [[Photo & Video]]
 - [[Object Recognition]]
 - [[Brief Code Introduction]]
+- [[YOLO]]
 - [[commit]]
 - [[Fork Project]]
