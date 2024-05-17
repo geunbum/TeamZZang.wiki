@@ -4,5 +4,4 @@
 - [[Object Recognition]]
 - [[YOLO]]
 - [[Brief Code Introduction]]
-- [[commit]]
 - [[Fork Project]]
