@@ -1,6 +1,5 @@
 - [[Home]]
-- [[Project]]
-  - [[Photo & Video]]
+- [[Photo & Video]]
 - [[Object Recognition]]
 - [[YOLO]]
 - [[Brief Code Introduction]]
