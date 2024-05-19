@@ -3,7 +3,7 @@
   또는 비디오를 볼 때 인물, 물체, 장면 및 시각적 세부 사항을 쉽게 알아챌 수 있습니다. 객체 인식 작동 방식으로 머신 러닝과 딥러닝 기술이 객체 인식 문제에 접근하는 방식으로 널리 사용되고 있습니다. 두 기술은 이미지에서 객체를 식별하는 방법을 학습하지만, 실행 방식은 서로 다릅니다.
 
 ![1712062070176](https://github.com/geunbum/TeamZZang/assets/162940362/27ed724b-74a8-4909-a710-0eef0d4f60a2)
-
+객체 인식(왼쪽)과 객체감지(오른쪽)
 ● 객체 인식하지 못한 사진 or 영상, 객체 인식된 사진 or 영상
 
 ● 관련주소 https://kr.mathworks.com/solutions/image-video-processing/object-recognition.html
