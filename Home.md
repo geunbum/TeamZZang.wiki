@@ -12,8 +12,9 @@ Welcome to the TeamZZang Opensource TeamProject wiki!!
 ## YOLO
 ● YOLO란? : YOLO(You Only Look Once)는 물체 검출(Object Detection)에서 대표적인 딥러닝 모델이라고 할 수 있습니다. 물체 검출(Object Detection)은 이미지 내에 존 
   재하는 물체를 찾고, 이들을 구분하는 기술입니다. 영상처리나 CV분야에서 기본적이고 또 많이 쓰는 기법입니다. YOLO(You Only Look Once)모델은 말 그대로 이미지를 한 
-  번만 보고 바로 물체를 검출하는 딥러닝 기술을 이용한 물체 검출 모델입니다. YOLO의 특징은 3가지 정도 있습니다.
+  번만 보고 바로 물체를 검출하는 딥러닝 기술을 이용한 물체 검출 모델입니다.
 
+### YOLO의 특징
   i. 이미지 전체를 한 번만 본다.
   
   ii. 통합된 모델을 사용해 간단합니다.
