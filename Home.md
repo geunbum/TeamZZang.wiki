@@ -1,13 +1,6 @@
 # Welcome to the TeamZZang Opensource TeamProject wiki!!
 # Photo & Video Object Recognition 오픈소스소프트웨어. 자세한 내용은 오른쪽 목록에서 참고해주세요.
 
-## 객체 인식
-● 객체 인식은 이미지 또는 비디오 상의 객체를 식별하는 컴퓨터 비전 기술입니다. 객체 인식은 딥러닝과 머신 러닝 알고리즘을 통해 산출되는 핵심 기술입니다. 사람은 사진 
-  또는 비디오를 볼 때 인물, 물체, 장면 및 시각적 세부 사항을 쉽게 알아챌 수 있습니다.
-
-● 객체 인식하지 못한 사진 or 영상, 객체 인식된 사진 or 영상
-
-● 관련주소 https://kr.mathworks.com/solutions/image-video-processing/object-recognition.html
 ## YOLO
 ● YOLO란? : YOLO(You Only Look Once)는 물체 검출(Object Detection)에서 대표적인 딥러닝 모델이라고 할 수 있습니다. 물체 검출(Object Detection)은 이미지 내에 존 
   재하는 물체를 찾고, 이들을 구분하는 기술입니다. 영상처리나 CV분야에서 기본적이고 또 많이 쓰는 기법입니다. YOLO(You Only Look Once)모델은 말 그대로 이미지를 한 
