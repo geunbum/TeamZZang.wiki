@@ -1,4 +1,8 @@
-Welcome to the TeamZZang wiki!
+Welcome to the TeamZZang Opensource TeamProject wiki!
 -----
 # Photo & Video Object Recognition 오픈소스소프트웨어.
-# TeamProject내용은 Wiki페이지 오른쪽 목록을 봐주세요.
+# 프로젝트
+## 객체 인식
+## YOLO
+## 
+
