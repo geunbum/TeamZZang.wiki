@@ -13,4 +13,5 @@
 ![1920px-Detected-with-YOLO--Schreibtisch-mit-Objekten](https://github.com/geunbum/TeamZZang/assets/162940362/efe31bfe-ffc8-495f-b28b-3b749f8b21d3)
 
 ● 관련주소 -https://rubber-tree.tistory.com/119
+ 
 -https://ko.wikipedia.org/wiki/객체_탐지
