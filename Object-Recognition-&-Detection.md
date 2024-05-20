@@ -5,13 +5,14 @@
 
 객체 인식(왼쪽)과 객체감지(오른쪽)
 
-● 관련주소 -https://kr.mathworks.com/solutions/image-video-processing/object-recognition.html
+### ● 관련주소 
+### -https://kr.mathworks.com/solutions/image-video-processing/object-recognition.html
 
 ## 객체 검출
 ● 객체 검출은 사진 또는 동영상에서의 영상처리와 컴퓨터 비전 분야에서 기본적이면서 많이 활용되는 기술 중에 하나입니다. 객체 검출 알고리즘에서는 주요 객체를 탐지하고 해당 객체를 중심으로 경계 박스를 표시하여 구분하며, 활용분야로는 차량 감지/추적, 감시 시스템등이 있습니다. 최근에는 얼굴 인식, 이미지 분류, 비디오 인식, 음성 인식등과 같은 다양한 응용 분야에서 활용되고 있습니다. 
 
 ![1920px-Detected-with-YOLO--Schreibtisch-mit-Objekten](https://github.com/geunbum/TeamZZang/assets/162940362/efe31bfe-ffc8-495f-b28b-3b749f8b21d3)
 
-● 관련주소 -https://rubber-tree.tistory.com/119
- 
--https://ko.wikipedia.org/wiki/객체_탐지
+### ● 관련주소 
+### -https://rubber-tree.tistory.com/119
+### -https://ko.wikipedia.org/wiki/객체_탐지
