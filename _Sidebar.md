@@ -2,5 +2,4 @@
 - [[Photo & Video]]
 - [[Object Recognition & Detection]]
 - [[YOLO]]
-- [[Brief Code Introduction]]
 - [[Fork Project]]
