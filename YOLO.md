@@ -13,3 +13,7 @@
 ### ● 관련주소 
 #### -https://velog.io/@hhhong/Object-Detection-with-YOLO    
 #### -https://brunch.co.kr/@aischool/11
+
+### ● YOLO 논문
+#### - 논문 원본 : https://arxiv.org/pdf/1506.02640
+#### - 논문 번역본 : https://bkshin.tistory.com/entry/논문-리뷰-YOLOYou-Only-Look-Once
