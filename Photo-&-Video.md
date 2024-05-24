@@ -4,3 +4,11 @@
 
 비디오의 영상의 크기로 인해 업로드 불가. 대신 Video URL 확인
 Video URL : https://drive.google.com/drive/folders/1UYnaQl8TxbhT_N_G87bfaLa5n8CEBEij?usp=share_link
+
+#### 출처
+##### 이미지 출처
+ * #### <a href="https://www.pexels.com/ko-kr/photo/1108099/"> 출처 Pexels/Chevanon Photography </a>
+ * #### <a href="https://www.pexels.com/ko-kr/photo/8916937/"> 출처 Pexels/Lu Li </a>
+##### 영상 출처
+* #### <a href="https://www.motionelements.com/embed/c/13108024"> 출처 motionelements </a>
+* #### <a href="https://pixabay.com/ko/videos/암소-목장-목초지-포유-동물-199341)"> 출처 pixabay </a>
