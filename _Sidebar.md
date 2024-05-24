@@ -2,4 +2,3 @@
 - [[Photo & Video]]
 - [[Object Recognition & Detection]]
 - [[YOLO]]
-- [[Fork Project]]
