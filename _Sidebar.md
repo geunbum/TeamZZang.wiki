@@ -2,3 +2,4 @@
 - [[Photo & Video]]
 - [[Object Recognition & Detection]]
 - [[YOLO]]
+- [[Resources Used]]
