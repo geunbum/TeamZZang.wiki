@@ -4,5 +4,5 @@
  - [객체인식](https://kr.mathworks.com/solutions/image-video-processing/object-recognition.html) 
 
 ### YOLO
- - [Yolov3] : 설치(https://github.com/patrick013/Object-Detection---Yolov3/blob/master/model/yolov3.weights)
-              GitHub 참고 자료(https://github.com/ultralytics/yolov3)
+ - [설치 파일](https://github.com/patrick013/Object-Detection---Yolov3/blob/master/model/yolov3.weights)
+ - [참고 GitHub 사이트](https://github.com/ultralytics/yolov3)
