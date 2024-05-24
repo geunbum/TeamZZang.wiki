@@ -8,7 +8,7 @@
 
 ### 시작하기
  프로젝트를 탐색하는 데 도움이 되는 주요 섹션의 상세 내용은 사이드바에 나열된 페이지를 참고해주세요
-  - [Home](https://github.com/geunbum/TeamZZang/wiki/Home)
-  - [Photo & Video](https://github.com/geunbum/TeamZZang/wiki/Photo-%26-Video)
-  - [Object Recognition & Detection](https://github.com/geunbum/TeamZZang/wiki/Object-Recognition-%26-Detection)
-  - [YOLO](https://github.com/geunbum/TeamZZang/wiki/YOLO)
+  - [Photo & Video] : 사진과 영상 관련
+  - [Object Recognition & Detection] : 객체 인식과 검출 관련
+  - [YOLO] : YOLO(You Only Look Once) 관련
+  - [Resources Used] : 참고 문헌과 자료 관련
